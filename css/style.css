@@ -1,6 +1,6 @@
 /* O visual principal é feito com Tailwind (CDN). Aqui ficam só os efeitos que o Tailwind não faz sozinho. */
 
-/* Sublinhado animado do menu (hover) */
+/* Sublinhado animado do menu (hover) 
 .menu-link {
     text-decoration: none;
     font-size: large;
@@ -23,3 +23,4 @@
 .menu-link:hover::after {
     width: 100%;
 }
+*/
